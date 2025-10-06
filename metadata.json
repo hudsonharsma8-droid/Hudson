@@ -1,0 +1,5 @@
+{
+  "name": "Neon Web Slinger",
+  "description": "A physics-based game where you swing across a map using a web-like rope, avoiding obstacles. Click to attach your web and swing, click again to release and fly.",
+  "requestFramePermissions": []
+}
